@@ -1,0 +1,12 @@
+node_modules/
+
+dist/
+build/
+tmp/
+
+.cache
+.yarn
+.npm
+
+.idea/
+.vscode/*

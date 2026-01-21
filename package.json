@@ -1,0 +1,21 @@
+{
+  "name": "find-click",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "go-03": "npx ts-node src/index-03.ts",
+    "go-04": "npx ts-node src/index-04.ts",
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "node-cron": "^4.2.1"
+  }
+}
